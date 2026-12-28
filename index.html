@@ -2,7 +2,10 @@
 <html lang="en">
     <head>
         <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1.0"
+        />
         <title>Jeff Erickson</title>
         <style>
             @font-face {
@@ -82,7 +85,10 @@
                     loadMore() {
                         const nextCount =
                             this.visibleImages.length + this.batchSize;
-                        this.visibleImages = this.allImages.slice(0, nextCount);
+                        this.visibleImages = this.allImages.slice(
+                            0,
+                            nextCount,
+                        );
                     },
                     setupObserver() {
                         if (!("IntersectionObserver" in window)) {
@@ -263,6 +269,95 @@
                 }));
             });
         </script>
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "Person",
+                "@id": "https://erick.fi/#person",
+                "name": "Jeff Erickson",
+                "url": "https://erick.fi/",
+                "description": "Software Engineering Manager at Posti in Finland, with over 15 years of experience as a backend software engineer.",
+                "jobTitle": "Software Engineering Manager",
+                "email": "jeff@erick.so",
+                "telephone": "+358453469200",
+                "worksFor": {
+                    "@type": "Organization",
+                    "name": "Posti Group Suomi Oy",
+                    "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "Mannerheiminaukio 1 A",
+                        "addressLocality": "Helsinki",
+                        "postalCode": "00100",
+                        "addressCountry": "FI"
+                    }
+                },
+                "workLocation": {
+                    "@type": "Place",
+                    "name": "Postitalo",
+                    "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "Mannerheiminaukio 1 A",
+                        "addressLocality": "Helsinki",
+                        "postalCode": "00100",
+                        "addressCountry": "FI"
+                    }
+                },
+                "homeLocation": {
+                    "@type": "Place",
+                    "address": {
+                        "@type": "PostalAddress",
+                        "addressLocality": "Porvoo",
+                        "alternateName": "Borgå",
+                        "addressCountry": "FI"
+                    }
+                },
+                "alumniOf": [
+                    {
+                        "@type": "CollegeOrUniversity",
+                        "name": "Hunter College",
+                        "address": {
+                            "@type": "PostalAddress",
+                            "addressLocality": "New York",
+                            "addressRegion": "NY",
+                            "addressCountry": "US"
+                        },
+                        "parentOrganization": {
+                            "@type": "CollegeOrUniversity",
+                            "name": "City University of New York",
+                            "alternateName": "CUNY"
+                        }
+                    },
+                    {
+                        "@type": "CollegeOrUniversity",
+                        "name": "New York University",
+                        "address": {
+                            "@type": "PostalAddress",
+                            "addressLocality": "New York",
+                            "addressRegion": "NY",
+                            "addressCountry": "US"
+                        }
+                    },
+                    {
+                        "@type": "CollegeOrUniversity",
+                        "name": "University of Washington",
+                        "address": {
+                            "@type": "PostalAddress",
+                            "addressLocality": "Seattle",
+                            "addressRegion": "WA",
+                            "addressCountry": "US"
+                        }
+                    }
+                ],
+                "sameAs": [
+                    "https://www.linkedin.com/in/jpericks",
+                    "https://github.com/jefferickson"
+                ],
+                "mainEntityOfPage": {
+                    "@type": "WebPage",
+                    "@id": "https://erick.fi/"
+                }
+            }
+        </script>
     </head>
     <body
         class="min-h-screen flex flex-col items-center pt-10 max-w-7xl mx-auto w-full"
@@ -401,8 +496,8 @@
                                     rel="noopener noreferrer"
                                     >Finland</a
                                 >
-                                with my girlfriend Ina, daughter Saga, and cat Masse. I grew up
-                                in
+                                with my girlfriend Ina, daughter Saga, and cat
+                                Masse. I grew up in
                                 <a
                                     href="https://www.openstreetmap.org/#map=11/46.8689/-113.9921&layers=P"
                                     class="underline"
@@ -410,9 +505,9 @@
                                     rel="noopener noreferrer"
                                     >Montana</a
                                 >
-                                and lived in New York City for many years before
-                                moving to Finland in 2021. Big Sky to Big Apple
-                                to Big Sauna.
+                                and lived in New York City for many years
+                                before moving to Finland in 2021. Big Sky to
+                                Big Apple to Big Sauna.
                             </p>
 
                             <p class="mt-1 mb-6 text-gray-700">
@@ -424,10 +519,11 @@
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     >Posti</a
-                                >, Finland's postal service and multi-national logistics company.
-                                In the past, I've had roles ranging from backend
-                                software engineer to government policy data
-                                analyst to public school teacher. My
+                                >, Finland's postal service and multi-national
+                                logistics company. In the past, I've had roles
+                                ranging from backend software engineer to
+                                government policy data analyst to public school
+                                teacher. My
                                 <a
                                     href="assets/files/erickson_cv.pdf"
                                     class="underline"
