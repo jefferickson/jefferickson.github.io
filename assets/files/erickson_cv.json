@@ -1,0 +1,250 @@
+{
+    "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+    "basics": {
+        "name": "Jeff Erickson",
+        "label": "Software Engineering Manager",
+        "image": "https://raw.githubusercontent.com/jefferickson/dotfiles/master/imgs/Jeff_Erickson.jpg",
+        "email": "jeff@erick.so",
+        "phone": "+358 45 346 9200",
+        "url": "https://erick.fi/",
+        "summary": "Experienced, versatile, and team-focused backend engineer and team lead with over 15 years of experience building software. Currently Software Engineering Manager at Posti in Finland; previously backend and data engineering roles across logistics, e-commerce, advertising analytics, and public education in New York City. Especially interested in building and maintaining data-focused systems and pipelines using Golang, Python, or Elixir/OTP.",
+        "location": {
+            "city": "Porvoo",
+            "region": "Uusimaa",
+            "countryCode": "FI"
+        },
+        "profiles": [
+            {
+                "network": "LinkedIn",
+                "username": "jpericks",
+                "url": "https://www.linkedin.com/in/jpericks/"
+            },
+            {
+                "network": "GitHub",
+                "username": "jefferickson",
+                "url": "https://github.com/jefferickson"
+            }
+        ],
+        "custom": {
+            "eligibility": {
+                "nationalities": ["US", "FI"],
+                "workAuthorization": [
+                    "Finland",
+                    "European Union (EU)",
+                    "European Economic Area (EEA)",
+                    "United States (US)",
+                    "Nordics (Denmark, Finland, Iceland, Norway, Sweden)",
+                    "Switzerland"
+                ],
+                "note": "Dual American/Finnish citizen authorized to work in both the EU/EEA and the US."
+            }
+        }
+    },
+    "work": [
+        {
+            "name": "Posti Group",
+            "position": "Software Engineering Manager",
+            "location": "Helsinki, Finland",
+            "startDate": "2024-09",
+            "summary": "Split role: software development (50%) and team management (50%).",
+            "highlights": [
+                "Previous Role: Senior Software Developer (Sep 2024 - Feb 2025)"
+            ]
+        },
+        {
+            "name": "Daily Harvest",
+            "position": "Staff Software Engineer, Services",
+            "location": "New York, NY, US and Remote (Finland)",
+            "startDate": "2019-09",
+            "endDate": "2022-05",
+            "summary": "Technical lead on the Supply Chain Team, responsible for software that fulfills orders of frozen food products to 48 US states using multiple fulfillment centers and carriers",
+            "highlights": [
+                "Led large-scale integration project with fulfillment centers to streamline the order fulfillment process using Apache Airflow",
+                "Designed and built inventory management system for tracking inventory across the entire network of manufacturers and shipping centers using event sourcing/CQRS model, multiple cloud technologies, Go, and Protocol Buffers",
+                "Built system to allow for Operations to make regular changes to shipping configurations based on geography",
+                "Designed and contributed to a system to better optimize dry ice levels used per order",
+                "Developed internal software development kit to streamline development of internal Apache Airflow projects",
+                "Mentored junior and mid-level engineers",
+                "Previous Role: Senior Software Engineer (Sep 2019 - Jul 2020)"
+            ]
+        },
+        {
+            "name": "Oracle",
+            "position": "Senior Software Engineer",
+            "location": "New York, NY, US",
+            "startDate": "2018-11",
+            "endDate": "2019-08",
+            "summary": "Member of the Data Import Team on Moat Analytics, a platform for collecting and reporting digital advertising viewability statistics.",
+            "highlights": [
+                "Developed and maintained ETL pipelines in Python, processing terabytes of data per day from third-party APIs and FTP servers using Airflow, Hive, and AWS services including ECS, EMR, Athena, S3/Glacier, and SQS",
+                "Refactored and unified disparate legacy codebases into a modern ETL system using Airflow and Python 3",
+                "Deployed and managed all AWS infrastructure using Terraform",
+                "Maintained CI/CD pipelines using Jenkins and GitLab",
+                "Developed and maintained unit and integration tests using Pytest, moto, and related tooling",
+                "Provided on-call support ensuring uptime of all ETL systems and troubleshooting when necessary"
+            ]
+        },
+        {
+            "name": "Success Academy Charter Schools",
+            "position": "Software Engineer",
+            "location": "New York, NY, US",
+            "startDate": "2015-10",
+            "endDate": "2018-10",
+            "summary": "Member of SA Technology's engineering team, the Automation Team.",
+            "highlights": [
+                "Designed and developed backend REST APIs and microservices using AWS (Lambda, SNS, API Gateway, S3) for various projects, both internal- and external-facing, implementing event sourcing and CQRS where appropriate",
+                "Designed and developed frontend interfaces using Angular for SA Families, an external, family-facing website",
+                "Maintained and developed ETL processes between SA's two student information systems",
+                "Designed and developed an internal framework called Submarine to allow rapid development of Periscope (SQL-based) dashboards by other developers and analysts",
+                "Designed and developed web apps enabling school staff to make data-driven decisions based on current and historical academic and culture data",
+                "Consulted on the creation and administration of internal survey initiatives to ensure representative data was being collected",
+                "Designed and developed a number of Slack bots used by staff across the organization",
+                "Refactored legacy codebase and database design for efficiency",
+                "Negotiated and managed vendor contracts",
+                "Previous Role: Research Scientist (Oct 2015 - Apr 2017)"
+            ]
+        },
+        {
+            "name": "New York City Department of Education",
+            "position": "Director, School Performance Policy",
+            "location": "New York, NY, US",
+            "startDate": "2013-10",
+            "endDate": "2015-10",
+            "summary": "Managed a team of 3 policy analysts to develop, analyze, and report on school accountability policies and initiatives.",
+            "highlights": [
+                "Implemented new quantitative principal evaluation system for over 1,600 school principals",
+                "Developed new measure of student poverty using a blend of internal data and US Census data",
+                "Developed student grouping algorithm with concurrent Python and Go to measure achievement of \"similar\" students",
+                "Performed ad-hoc analyses using SAS, R, and SQL, often with data sources of 1 million+ observations",
+                "Led introductory R trainings attended by over 50 colleagues and presented on topics such as using Git and RStudio/RMarkdown for data analysis projects via the DOE Analytics Club",
+                "Led trainings for educators and parents on how to understand and use public reports of school quality",
+                "Previous Role: Associate Director, Office of School Performance (Oct 2013 - Nov 2014)"
+            ]
+        },
+        {
+            "name": "Success Academy Charter Schools",
+            "position": "Director, Data Reporting",
+            "location": "New York, NY, US",
+            "startDate": "2010-08",
+            "endDate": "2013-10",
+            "summary": "Managed team of 2 network staff and 22 school staff to collect, analyze, and report academic data",
+            "highlights": [
+                "Designed, developed, and implemented an academic data warehouse using MySQL for storage of all internal data, and developed software in Perl and R to leverage this database and automate many forms of internal reporting",
+                "Conducted internal research and analysis using collected data",
+                "Produced many reports of internal accountability used by school leaders, teachers, the CEO, and board members",
+                "Coordinated and developed data-related trainings for school-based staff",
+                "Managed forms of external accountability, including city/state government and grant reporting",
+                "Managed external vendors, contracted software developers, and seasonal interns",
+                "Promoted through the data team: Data and Accountability Assistant (Aug 2010 - Jun 2011), Associate (Jun 2011 - Jun 2012), Manager (Jun 2012 - Apr 2013), then Director."
+            ]
+        },
+        {
+            "name": "New York City Department of Education",
+            "position": "Teacher",
+            "location": "New York, NY, US",
+            "startDate": "2009-07",
+            "endDate": "2010-06",
+            "summary": "Middle and High School Math Teacher"
+        },
+        {
+            "name": "Math for America",
+            "position": "Fellow",
+            "location": "New York, NY, US",
+            "startDate": "2008-06",
+            "endDate": "2010-06"
+        }
+    ],
+    "education": [
+        {
+            "institution": "CUNY Hunter College",
+            "url": "https://www.hunter.cuny.edu/",
+            "area": "Statistics",
+            "studyType": "Master of Arts (MA)",
+            "startDate": "2015-08",
+            "endDate": "2018-05",
+            "courses": [
+                "Capstone: Two Americas in Tweets: A Method for Analyzing Twitter Data with Structural Topic Models"
+            ]
+        },
+        {
+            "institution": "New York University",
+            "url": "https://www.nyu.edu/",
+            "area": "Mathematics Education",
+            "studyType": "Master of Arts (MA)",
+            "startDate": "2008-06",
+            "endDate": "2009-05"
+        },
+        {
+            "institution": "University of Washington",
+            "url": "https://www.washington.edu/",
+            "area": "Mathematics",
+            "studyType": "Bachelor of Arts (BA)",
+            "startDate": "2005-08",
+            "endDate": "2008-03"
+        }
+    ],
+    "skills": [
+        {
+            "name": "Programming Languages",
+            "keywords": [
+                "Python",
+                "Go",
+                "R/Pandas",
+                "Elixir/OTP",
+                "Elm",
+                "SQL"
+            ]
+        },
+        {
+            "name": "Data Engineering",
+            "keywords": [
+                "Apache Airflow",
+                "ETL Pipelines",
+                "PostgreSQL",
+                "MySQL",
+                "PostGIS",
+                "Event Sourcing/CQRS",
+                "AWS DynamoDB",
+                "AWS Athena",
+                "AWS S3",
+                "AWS EMR"
+            ]
+        },
+        {
+            "name": "Cloud & Infrastructure",
+            "keywords": [
+                "AWS",
+                "GCP",
+                "Terraform",
+                "CDK",
+                "Docker",
+                "AWS Lambda",
+                "Kafka",
+                "REST API Design",
+                "Jenkins",
+                "GitLab CI",
+                "Github Actions",
+                "Serverless Design"
+            ]
+        },
+        {
+            "name": "Tools",
+            "keywords": [
+                "Linux",
+                "Bash/Zsh",
+                "Git/GitHub",
+                "Vim",
+                "Markdown/LaTeX",
+                "LLM/AI Coding Agents"
+            ]
+        }
+    ],
+    "languages": [
+        { "language": "English", "fluency": "Native" },
+        { "language": "Swedish", "fluency": "Intermediate (B2)" }
+    ],
+    "meta": {
+        "version": "2026.12.28.3",
+        "lastModified": "2026-12-28"
+    }
+}

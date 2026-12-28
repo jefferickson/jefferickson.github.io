@@ -275,7 +275,24 @@
                 "@type": "Person",
                 "@id": "https://erick.fi/#person",
                 "name": "Jeff Erickson",
+                "nationality": [
+                    { "@type": "Country", "name": "United States" },
+                    { "@type": "Country", "name": "Finland" }
+                ],
+                "knowsLanguage": [
+                    {
+                        "@type": "Language",
+                        "name": "English",
+                        "alternateName": "en"
+                    },
+                    {
+                        "@type": "Language",
+                        "name": "Swedish",
+                        "alternateName": "sv"
+                    }
+                ],
                 "url": "https://erick.fi/",
+                "image": "https://raw.githubusercontent.com/jefferickson/dotfiles/master/imgs/Jeff_Erickson_2.jpg",
                 "description": "Software Engineering Manager at Posti in Finland, with over 15 years of experience as a backend software engineer.",
                 "jobTitle": "Software Engineering Manager",
                 "email": "jeff@erick.so",
@@ -308,6 +325,7 @@
                         "@type": "PostalAddress",
                         "addressLocality": "Porvoo",
                         "alternateName": "Borgå",
+                        "postalCode": "06100",
                         "addressCountry": "FI"
                     }
                 },
@@ -348,6 +366,17 @@
                         }
                     }
                 ],
+                "subjectOf": {
+                    "@type": "DigitalDocument",
+                    "name": "Curriculum Vitae",
+                    "encoding": [
+                        {
+                            "@type": "MediaObject",
+                            "contentUrl": "https://erick.fi/assets/files/cv.json",
+                            "encodingFormat": "application/json"
+                        }
+                    ]
+                },
                 "sameAs": [
                     "https://www.linkedin.com/in/jpericks",
                     "https://github.com/jefferickson"

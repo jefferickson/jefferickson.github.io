@@ -1,0 +1,30 @@
+name: Publish CV gist
+
+on:
+  push:
+    branches: [master]
+    paths: ["assets/files/erickson_cv.json"]
+  workflow_dispatch:
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate cv.json against JSON Resume schema
+        run: npx --yes resume-cli validate assets/files/erickson_cv.json
+
+      - name: Push erickson_cv.json to public gist
+        env:
+          GIST_TOKEN: ${{ secrets.GIST_TOKEN }}
+          GIST_ID: ${{ vars.GIST_ID }}
+        run: |
+          jq -n --rawfile content assets/files/erickson_cv.json \
+            '{description: "Jeff Erickson — CV (JSON Resume)",
+              files: {"cv.json": {content: $content}}}' > /tmp/payload.json
+          curl -sf -X PATCH \
+            -H "Authorization: token $GIST_TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            -d @/tmp/payload.json \
+            "https://api.github.com/gists/$GIST_ID"
