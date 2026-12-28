@@ -22,7 +22,7 @@ jobs:
         run: |
           jq -n --rawfile content assets/files/erickson_cv.json \
             '{description: "Jeff Erickson — CV (JSON Resume)",
-              files: {"cv.json": {content: $content}}}' > /tmp/payload.json
+              files: {"resume.json": {content: $content}}}' > /tmp/payload.json
           curl -sf -X PATCH \
             -H "Authorization: token $GIST_TOKEN" \
             -H "Accept: application/vnd.github+json" \
