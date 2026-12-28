@@ -13,7 +13,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Validate cv.json against JSON Resume schema
-        run: npx --yes resume-cli validate assets/files/erickson_cv.json
+        run: npx --yes resume-cli validate --resume assets/files/erickson_cv.json
 
       - name: Push erickson_cv.json to public gist
         env:
